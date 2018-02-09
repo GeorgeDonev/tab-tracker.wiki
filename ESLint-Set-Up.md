@@ -14,3 +14,5 @@ Place the eslint command like-wise in the scripts "start" or other keywords as n
    },
 ```
 **try to implement `eslint --fix` in some capacity in the future. 
+
+Make sure to set-up **Webstorm** [styling guidelines and auto-checker for ECMA6](https://standardjs.com/webstorm.html)
