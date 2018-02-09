@@ -15,4 +15,5 @@ Place the eslint command like-wise in the scripts "start" or other keywords as n
 ```
 **try to implement `eslint --fix` in some capacity in the future. 
 
-Make sure to set-up **Webstorm** [styling guidelines and auto-checker for ECMA6](https://standardjs.com/webstorm.html)
+Make sure to set-up **Webstorm** [styling guidelines and auto-checker for ECMA6](https://standardjs.com/webstorm.html) : > To set the JavaScript Standard Style as default
+> Open the Code Style. JavaScript page (in the Settings/Preferences dialog (Ctrl+Alt+S), choose Editor | Code Style | JavaScript), click Set from, and then choose Predefined Style | JavaScript Standard Style. The style will replace your current scheme.
