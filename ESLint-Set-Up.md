@@ -1,0 +1,16 @@
+Run this in the server, or client directories to initialize ESLint and generate a .eslintrc profile.
+
+`machine@machine:~/tab-tracker-master/server$ node ./node_modules/eslint/bin/eslint.js --init`
+
+Place the eslint command like-wise in the scripts "start" or other keywords as needed. "Start" keyword has everything raw for best transparency.
+
+```json
+ "scripts": {
+     "start": "eslint src/**/*.js && nodemon ./src/app.js --exec",
+     "server": "eslint src/**/*.js && node ./src/app.js",
+     "lint": "eslint src/**/*.js",
+     "lint:fix": "eslint src/**/*.js  --fix",
+     "seed": "node seed"
+   },
+```
+**try to implement `eslint --fix` in some capacity in the future. 
