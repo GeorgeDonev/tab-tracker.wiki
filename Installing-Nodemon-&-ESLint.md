@@ -1,1 +1,1 @@
-machine@machine:~/tab-tracker-master/server$ npm install --save nodemon eslint
+`machine@machine:~/tab-tracker-master/server$ npm install --save nodemon eslint`
